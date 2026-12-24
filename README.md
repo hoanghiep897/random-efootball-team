@@ -19,6 +19,9 @@ Dữ liệu ban đầu: video eFootball v6.0.0 (https://www.youtube.com/watch?v=
 - `styles.css`: giao diện và font nhúng phục vụ ảnh có tiếng Việt.
 - `index.html`: trang tĩnh, không cần build.
 
-Cập nhật số sao hoặc đổi đội: sửa bản ghi trong teams.js, sửa logo/menu tương ứng nếu cần, cập nhật dataInfo.version và nguồn, rồi chạy `node tests/smoke.cjs`. Mở index.html trực tiếp để kiểm tra; Vercel triển khai tĩnh từ thư mục gốc, không cần cài dependency. Để giữ lịch sử của người dùng, hãy giữ nguyên name trừ khi tên thực sự thay đổi. Repo chưa tự động liên kết triển khai Vercel.
+Cập nhật số sao hoặc đổi đội: sửa bản ghi trong teams.js, sửa logo/menu tương ứng nếu cần, cập nhật dataInfo.version và nguồn, rồi chạy `node tests/smoke.cjs`. Mở index.html trực tiếp để kiểm tra; Vercel triển khai tĩnh từ thư mục gốc, không cần cài dependency. Để giữ lịch sử của người dùng, hãy giữ nguyên name trừ khi tên thực sự thay đổi. 
+
+## Triển khai tự động
+Repo đã được liên kết với dự án Vercel `random-football`. Các thay đổi được push vào nhánh `main` để Vercel triển khai bản production trên https://random-football-six.vercel.app. Sau khi commit, kiểm tra trạng thái deployment trong Vercel trước khi thông báo cập nhật.
 
 Tài nguyên logo/icon trích từ video được cung cấp, dùng để nhận diện đội trong game; thương hiệu thuộc chủ sở hữu tương ứng. Font DejaVu có giấy phép trong styles.css.
