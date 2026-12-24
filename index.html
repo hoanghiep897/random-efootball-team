@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="vi">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Random Football</title><meta name="description" content="Bốc ngẫu nhiên 5 đội 4,5 và 5 sao để đá local 2vs2.">
+<link rel="stylesheet" href="styles.css"></head>
+<body><main><header><div class="brand"><span aria-hidden="true">⚽</span> RANDOM FOOTBALL</div><div class="mode">eFootball · Exhibition 2vs2</div></header>
+<h1>Chọn đội ngẫu nhiên.</h1><p class="lead" id="lead">Random 1 hoặc 5 đội trong danh sách 83 đội từ 4,5 đến 5 sao.</p>
+<div class="filters"><label>Số đội mỗi lượt<select id="drawSize"><option value="5">5 đội</option><option value="1">1 đội</option></select></label><label>Số sao<select id="rating"><option value="all">4,5 &amp; 5 sao</option><option value="4.5">Chỉ 4,5 sao</option><option value="5">Chỉ 5 sao</option></select></label><label>Loại đội<select id="type"><option value="all">Tất cả đội</option><option value="club">Câu lạc bộ</option><option value="national">Đội tuyển quốc gia</option></select></label><p class="pool"><strong id="pool">83</strong> đội đủ điều kiện</p></div>
+<div class="history-controls"><label class="no-repeat"><input type="checkbox" id="noRepeat"><span>Không random lại đội đã xuất hiện</span></label><div class="history-meta"><span id="historyCount">Đã xuất hiện: 0/83</span><button class="secondary reset" id="resetHistory" type="button">Reset</button></div></div><div class="results" id="results" aria-live="polite"></div><div class="actions"><button class="random" id="draw">⤨ &nbsp; Random 5 đội</button><button class="secondary capture" id="capture" disabled><span aria-hidden="true">▣</span> Chụp ảnh</button><button class="secondary" id="copy" disabled>Sao chép</button></div><p id="status" class="status" role="status"></p>
+<details class="list"><summary id="listTitle">Xem danh sách 83 đội</summary><div class="list-tool"><input id="query" placeholder="Tìm đội bóng…" aria-label="Tìm đội bóng"><span id="searchCount"></span></div><div class="table-wrap"><table><thead><tr><th>Đội bóng</th><th>Tên trong game</th><th>Đường dẫn trong game</th><th>Số sao</th></tr></thead><tbody id="tbody"></tbody></table></div></details>
+<footer>Logo, đường dẫn chọn đội và dữ liệu từ <a id="dataSource" href="https://www.youtube.com/watch?v=pYwBOtDJsVc" target="_blank" rel="noopener noreferrer">video eFootball v6.0.0</a>. Số sao hoặc đội có sẵn trong Exhibition có thể khác ở bản cập nhật hiện tại.</footer>
+</main>
+<dialog class="share-dialog" id="shareDialog" aria-labelledby="shareTitle">
+ <div class="share-header"><h2 id="shareTitle">Ảnh kết quả</h2><button class="close-dialog" id="closeShare" aria-label="Đóng" type="button">×</button></div>
+ <div class="share-body"><img id="sharePreview" alt="Ảnh các đội vừa được chọn"><p id="shareHint" class="share-hint" role="status"></p></div>
+ <div class="share-actions"><button class="random share-native" id="nativeShare" type="button" hidden>Chia sẻ ảnh</button><a class="secondary download-image" id="downloadImage" download="random-football.png">Tải ảnh PNG</a></div>
+</dialog><script src="data/teams.js"></script>
+<script src="data/menus.js"></script>
+<script src="data/logos.js"></script>
+<script src="app.js"></script></body></html>
