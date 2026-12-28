@@ -1,4 +1,5 @@
 // Edit team names, ratings (4.5/5), and menu IDs here.
+// 2026-12-28: Marseille removed from the eligible pool (now 4 stars, per user).
 const dataInfo = {
   "version": "v6.0.0",
   "sourceUrl": "https://www.youtube.com/watch?v=pYwBOtDJsVc"
@@ -41,7 +42,6 @@ const teams = [
   {"name":"Paris Saint-Germain","game":"Paris Saint-Germain","region":"Pháp","type":"club","rating":5,"menuRegion":"eu","menuLeague":"fra","spanish":"","alternateMenu":null},
   {"name":"AS Monaco","game":"AS Monaco","region":"Pháp","type":"club","rating":4.5,"menuRegion":"eu","menuLeague":"fra","spanish":"","alternateMenu":null},
   {"name":"Olympique Lyonnais","game":"Olympique Lyonnais","region":"Pháp","type":"club","rating":4.5,"menuRegion":"eu","menuLeague":"fra","spanish":"","alternateMenu":null},
-  {"name":"Olympique de Marseille","game":"Olympique de Marseille","region":"Pháp","type":"club","rating":4.5,"menuRegion":"eu","menuLeague":"fra","spanish":"","alternateMenu":null},
   {"name":"Borussia Dortmund","game":"Borussia Dortmund","region":"Đức","type":"club","rating":4.5,"menuRegion":"eu","menuLeague":"other","spanish":"","alternateMenu":null},
   {"name":"Bayer Leverkusen","game":"Bayer 04 Leverkusen","region":"Đức","type":"club","rating":4.5,"menuRegion":"eu","menuLeague":"other","spanish":"","alternateMenu":null},
   {"name":"Eintracht Frankfurt","game":"Eintracht Frankfurt","region":"Đức","type":"club","rating":4.5,"menuRegion":"eu","menuLeague":"other","spanish":"","alternateMenu":null},
